@@ -1,0 +1,11 @@
+var R=require("../../chunks/ssr/[turbopack]_runtime.js")("server/app/_global-error/page.js")
+R.c("server/chunks/ssr/[root-of-the-server]__8340da94._.js")
+R.c("server/chunks/ssr/workspace_hackathon_agent-escrow_8e86347a._.js")
+R.c("server/chunks/ssr/06869_next_dist_e86107d6._.js")
+R.c("server/chunks/ssr/[root-of-the-server]__8ad14c85._.js")
+R.c("server/chunks/ssr/[root-of-the-server]__069c8a77._.js")
+R.c("server/chunks/ssr/06869_72574d23._.js")
+R.c("server/chunks/ssr/workspace_hackathon_agent-escrow_src_app_3fb81187._.js")
+R.c("server/chunks/ssr/7b621_agent-escrow__next-internal_server_app__global-error_page_actions_ab3541c2.js")
+R.m(50134)
+module.exports=R.m(50134).exports

@@ -1,0 +1,3 @@
+module.exports=[15497,(a,b,c)=>{let{createClientModuleProxy:d}=a.r(94232);a.n(d("[project]/workspace/hackathon/agent-escrow/node_modules/next/dist/client/components/builtin/global-error.js <module evaluation>"))},71037,(a,b,c)=>{let{createClientModuleProxy:d}=a.r(94232);a.n(d("[project]/workspace/hackathon/agent-escrow/node_modules/next/dist/client/components/builtin/global-error.js"))},62096,a=>{"use strict";a.i(15497);var b=a.i(71037);a.n(b)}];
+
+//# sourceMappingURL=06869_next_dist_client_components_builtin_global-error_440be8a3.js.map
